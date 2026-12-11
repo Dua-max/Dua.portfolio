@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Case Study — Your Name</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Ballet&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .case-nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .case-back{font-size:11px;font-weight:700;color:var(--olive)}
+    .case-hero{padding:100px 0 65px}.case-hero h1{font-size:clamp(52px,9vw,100px);margin:12px 0 20px}
+    .case-lead{max-width:600px;font-size:15px;line-height:1.9}
+    .case-preview{height:440px;margin:20px 0 70px;display:grid;place-items:center;background:var(--sage);color:var(--chocolate);font:clamp(35px,7vw,75px) var(--serif);text-align:center}
+    .case-grid{display:grid;grid-template-columns:1fr 2fr;gap:60px;padding-bottom:100px}
+    .case-facts{border-top:1px solid var(--line)}.case-fact{padding:16px 0;border-bottom:1px solid var(--line)}.case-fact span{display:block;color:var(--olive);font-size:9px;letter-spacing:.15em;font-weight:700}.case-fact strong{font:20px var(--serif);color:var(--chocolate)}
+    .case-copy h2{font-size:38px;margin:0 0 18px}.case-copy p{font-size:13px;line-height:2;margin-bottom:28px}
+    @media(max-width:680px){.case-hero{padding:65px 0 40px}.case-preview{height:280px}.case-grid{grid-template-columns:1fr;gap:35px;padding-bottom:70px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="case-nav"><a class="brand" href="index.html">YN<span>.</span></a><a class="case-back" href="index.html#projects">← BACK TO PROJECTS</a></nav>
+    <section class="case-hero"><p class="eyebrow" id="caseCategory">PROJECT CASE STUDY</p><h1 id="caseTitle">Project title</h1><p class="case-lead" id="caseLead">A project overview will appear here.</p></section>
+    <div class="case-preview" id="casePreview">PROJECT SCREENSHOT<br><small style="font:10px 'DM Sans';letter-spacing:.15em">REPLACE WITH YOUR OWN IMAGE</small></div>
+    <section class="case-grid">
+      <aside class="case-facts">
+        <div class="case-fact"><span>CATEGORY</span><strong id="factCategory">—</strong></div>
+        <div class="case-fact"><span>TOOLS</span><strong id="factTools">Add tools</strong></div>
+        <div class="case-fact"><span>ROLE</span><strong id="factRole">Add your role</strong></div>
+        <div class="case-fact"><span>STATUS</span><strong>Editable detail</strong></div>
+      </aside>
+      <div class="case-copy">
+        <h2>Project overview</h2><p id="caseOverview">Add the purpose and background of this project.</p>
+        <h2>My contribution</h2><p id="caseContribution">Describe your own role and contribution here. Do not include work you did not personally complete.</p>
+        <h2>Design & details</h2><p id="caseDetails">Add relevant design decisions, features, and lessons learned.</p>
+      </div>
+    </section>
+  </div>
+  <script src="project.js"></script>
+</body>
+</html>

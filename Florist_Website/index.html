@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Florist | Beautiful Flowers</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg florist-nav">
+    <div class="container">
+      <a class="navbar-brand logo" href="#home">Florist</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#mainNav" aria-controls="mainNav"
+              aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto nav-links">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-icons">
+          <a href="#" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+          <a href="#" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></a>
+          <a href="#" aria-label="Shopping cart"><i class="fa-solid fa-bag-shopping"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero">
+    <div class="container">
+      <div class="row align-items-center min-vh-75">
+        <div class="col-lg-6 hero-content">
+          <p class="eyebrow">WELCOME TO FLORIST</p>
+          <h1>Making beautiful flowers a part of your life</h1>
+          <p class="hero-text">
+            Fresh flowers, beautiful bouquets and thoughtful gifts,
+            arranged with love for every special moment.
+          </p>
+          <a href="#shop" class="btn florist-btn">SHOP NOW</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- FEATURES -->
+  <section id="services" class="features-section">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-md-4">
+          <div class="feature-box">
+            <i class="fa-solid fa-seedling"></i>
+            <h3>100% Freshness</h3>
+            <p>Fresh and carefully selected flowers for every bouquet.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="feature-box">
+            <i class="fa-solid fa-palette"></i>
+            <h3>Made by Artist</h3>
+            <p>Beautiful arrangements created with creativity and care.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="feature-box">
+            <i class="fa-solid fa-truck-fast"></i>
+            <h3>Own Courier</h3>
+            <p>Safe and reliable delivery right to your doorstep.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about-section section-padding">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <img
+            src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=85"
+            alt="Beautiful flowers"
+            class="about-img">
+        </div>
+
+        <div class="col-lg-6">
+          <p class="eyebrow">ABOUT FLORIST</p>
+          <h2>Flowers that speak from the heart</h2>
+          <p>
+            At Florist, we believe flowers can turn ordinary moments into
+            beautiful memories. Our bouquets are designed with fresh blooms,
+            soft colours and lots of love.
+          </p>
+          <p>
+            From everyday flowers to special gifts, we create arrangements
+            that make every occasion feel a little more special.
+          </p>
+          <a href="#contact" class="text-link">DISCOVER MORE <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section id="shop" class="category-section section-padding">
+    <div class="container">
+      <div class="section-heading text-center">
+        <p class="eyebrow">OUR COLLECTION</p>
+        <h2>Explore our flowers</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-sm-6 col-lg-4">
+          <a href="#" class="category-card">
+            <img src="https://images.unsplash.com/photo-1495231916356-a86217efff12?auto=format&fit=crop&w=900&q=85" alt="Fresh flowers">
+            <div class="category-overlay">
+              <h3>Fresh Flower</h3>
+              <span>25 Items</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <a href="#" class="category-card">
+            <img src="https://images.unsplash.com/photo-1526397751294-331021109fbd?auto=format&fit=crop&w=900&q=85" alt="Flower plant">
+            <div class="category-overlay">
+              <h3>Furniture Plant</h3>
+              <span>18 Items</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <a href="#" class="category-card">
+            <img src="https://images.unsplash.com/photo-1487070183336-b863922373d4?auto=format&fit=crop&w=900&q=85" alt="Flower bouquet">
+            <div class="category-overlay">
+              <h3>Flower Bouquet</h3>
+              <span>32 Items</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products-section section-padding">
+    <div class="container">
+      <div class="section-heading text-center">
+        <p class="eyebrow">BEST SELLERS</p>
+        <h2>Our beautiful bouquets</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="product-card">
+            <div class="product-img">
+              <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=85" alt="Pink bouquet">
+              <button class="heart-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            <div class="product-info">
+              <h3>Pink Blossom</h3>
+              <p>Fresh mixed flowers</p>
+              <strong>$35.00</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="product-card">
+            <div class="product-img">
+              <img src="https://images.unsplash.com/photo-1494336934272-f9c5a2a9d8b4?auto=format&fit=crop&w=700&q=85" alt="White bouquet">
+              <button class="heart-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            <div class="product-info">
+              <h3>Pure White</h3>
+              <p>Elegant white bouquet</p>
+              <strong>$42.00</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="product-card">
+            <div class="product-img">
+              <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=85" alt="Colourful bouquet">
+              <button class="heart-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            <div class="product-info">
+              <h3>Colour Garden</h3>
+              <p>Bright seasonal flowers</p>
+              <strong>$39.00</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="product-card">
+            <div class="product-img">
+              <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=700&q=85" alt="Rose bouquet">
+              <button class="heart-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            <div class="product-info">
+              <h3>Rose Romance</h3>
+              <p>Classic rose arrangement</p>
+              <strong>$48.00</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section class="quote-section">
+    <div class="container text-center">
+      <i class="fa-solid fa-quote-left quote-icon"></i>
+      <p class="quote">
+        “Beautiful flowers, lovely presentation and a service that made our
+        special day even more memorable.”
+      </p>
+      <span>— Happy Customer</span>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section section-padding">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6">
+          <p class="eyebrow">GET IN TOUCH</p>
+          <h2>Let flowers make your day beautiful</h2>
+          <p>
+            Have a question or want a custom bouquet? Send us a message and
+            our team will be happy to help.
+          </p>
+        </div>
+
+        <div class="col-lg-6">
+          <form id="contactForm" class="contact-form">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <input type="text" class="form-control" placeholder="Your Name" required>
+              </div>
+              <div class="col-md-6">
+                <input type="email" class="form-control" placeholder="Your Email" required>
+              </div>
+              <div class="col-12">
+                <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn florist-btn">SEND MESSAGE</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-5">
+          <a class="footer-logo" href="#home">Florist</a>
+          <p>
+            Fresh flowers and beautiful arrangements for life's special moments.
+          </p>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4>Links</h4>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#shop">Shop</a>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4>Help</h4>
+          <a href="#contact">Contact</a>
+          <a href="#">Delivery</a>
+          <a href="#">FAQ</a>
+        </div>
+
+        <div class="col-lg-3">
+          <h4>Follow us</h4>
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright">
+        © 2026 Florist. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Your JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
